@@ -1,6 +1,7 @@
 {
 	"name": "untitled-dictionary-module",
 	"version": "0.0.3",
+	"license": "SEE LICENSE IN LICENSE",
 	"svelte": "index.js",
 	"scripts": {
 		"dev": "svelte-kit dev",
